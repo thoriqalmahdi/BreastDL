@@ -1,0 +1,7 @@
+streamlit
+streamlit-cropper
+tensorflow
+opencv-python-headless
+pillow
+numpy
+pandas
